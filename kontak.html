@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+    <html lang=" id">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Kontak - Belinda Jaya</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+            body {
+                margin: 0;
+                font-family: 'Inter', sans-serif;
+                background-color: #d8d0c4;
+                /* beige lembut */
+                color: #1a1a1a;
+            }
+
+            nav {
+                max-width: 900px;
+                margin: 40px auto 60px auto;
+                display: flex;
+                justify-content: center;
+                gap: 120px;
+                font-weight: 700;
+                font-size: 1rem;
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+            }
+
+            nav a {
+                color: #1a1a1a;
+                text-decoration: none;
+                cursor: pointer;
+            }
+
+            nav a:hover,
+            nav a.active {
+                text-decoration: underline;
+            }
+
+            .container {
+                max-width: 900px;
+                margin: 0 auto 80px auto;
+                background-color: #d8d0c4;
+                border: 1px solid #9a8f85;
+                padding: 50px 40px;
+                box-sizing: border-box;
+            }
+
+            h1 {
+                font-size: 3rem;
+                font-weight: 700;
+                margin-bottom: 35px;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            label {
+                font-weight: 600;
+                font-size: 1.1rem;
+                margin-bottom: 7px;
+            }
+
+            input[type="text"],
+            input[type="email"],
+            textarea {
+                padding: 12px 15px;
+                font-size: 1rem;
+                border: 1px solid #a89987;
+                border-radius: 3px;
+                resize: vertical;
+                background-color: #fff;
+                font-family: 'Inter', sans-serif;
+                color: #222;
+            }
+
+            textarea {
+                height: 140px;
+            }
+
+            input[type="submit"] {
+                margin-top: 15px;
+                background-color: transparent;
+                border: 2px solid #1a1a1a;
+                padding: 14px 24px;
+                font-size: 1.1rem;
+                font-weight: 700;
+                cursor: pointer;
+                transition: background-color 0.3s ease, color 0.3s ease;
+            }
+
+            input[type="submit"]:hover {
+                background-color: #1a1a1a;
+                color: #fff;
+            }
+
+            /* Informasi kontak sekunder */
+            .contact-info {
+                margin-top: 40px;
+                font-size: 1rem;
+                color: #4a443e;
+            }
+
+            .contact-info strong {
+                display: inline-block;
+                width: 110px;
+            }
+
+            /* Responsive */
+            @media (max-width: 600px) {
+                nav {
+                    gap: 45px;
+                    font-size: 0.9rem;
+                    padding: 0 20px;
+                }
+
+                .container {
+                    padding: 30px 20px;
+                }
+            }
+        </style>
+    </head>
+
+<body>
+
+    <nav>
+        <a href="#bio">BIO</a>
+        <a href="#portfolio">PORTOFOLIO</a>
+        <a href="#podcast">PODCAST</a>
+        <a href="#blog">BLOG</a>
+        <a href="#contact" class="active">KONTAK</a>
+    </nav>
+
+    <div class="container" id="contact" role="main" aria-label="Form Kontak Belinda Jaya">
+        <h1>Kontak</h1>
+        <form action="#" method="POST" novalidate>
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required />
+
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+            <input type="submit" value="Kirim Pesan" />
+        </form>
+
+        <div class="contact-info" aria-label="Informasi Kontak Lainnya" style="margin-top: 40px;">
+            <p><strong>Email:</strong> <a href="mailto:Levi@gmail.com">Levi@gmail.com</a></p>
+            <p><strong>Telepon:</strong> <a href="tel:+628123456789">+62 812-3456-789</a></p>
+            <p><strong>Alamat:</strong> Cilegon</p>
+        </div>
+    </div>
+
+</body>
+
+</html>, initial-scale=1.0">
+<title>Document</title>
+</head>
+
+<body>
+
+</body>
+
+</html>

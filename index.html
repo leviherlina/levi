@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website Pribadi - Belinda Jaya</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Ubuntu', sans-serif, Arial, sans-serif;
+            background-color: #ddd3ca;
+            color: #2b2a28;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            padding: 30px 0 10px 0;
+            gap: 150px;
+            font-weight: 900;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        nav a {
+            color: #2b2a28;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px 20px 40px 20px;
+            background-color: #ddd3ca;
+            border: 1px solid #2b2a28;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .profile-text {
+            flex: 1;
+        }
+
+        .profile-text h1 {
+            font-weight: 700;
+            font-size: 3.8rem;
+            margin: 0 0 20px 0;
+            font-family: 'Ubuntu', sans-serif;
+        }
+
+        .profile-text p {
+            font-weight: 500;
+            font-size: 1.2rem;
+            margin: 0 0 35px 0;
+            max-width: 320px;
+            line-height: 1.5;
+        }
+
+        .social-handle {
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .social-icons {
+            font-size: 1.8rem;
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-icons a {
+            color: #2b2a28;
+            text-decoration: none;
+        }
+
+        .profile-photo img {
+            width: 380px;
+            border-radius: 2px;
+            object-fit: cover;
+        }
+
+        /* Responsive */
+        @media(max-width: 920px) {
+            .container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .profile-photo img {
+                max-width: 100%;
+                margin-top: 30px;
+            }
+        }
+    </style>
+    <!-- Link Font Awesome untuk ikon sosial -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <nav>
+        <a href="#bio">Bio</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#blog">Blog</a>
+    </nav>
+
+    <section id="bio" class="container">
+        <div class="profile-text">
+            <h1>Selamat datang di Web levi </h1>
+            <p>Saya adalah mahasiswa dari POLITEKNIK PGRI BANTEN.</p>
+            <div class="social-handle">@situssupercanggih</div>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="profile-photo">
+            <img src="fotolevi.jpg" />
+        </div>
+    </section>
+
+    <section id="portfolio" style="padding:40px; text-align:center;">
+        <h2>Portofolio</h2>
+        <p>NAMA :Levi herlina.</p>
+        <p>USIA :21 Tahun
+        <p>No Telp : 08263453787</p>
+        <p>email : Levi@gmil.com</p>
+        <p>alamat :Cilegon</p>
+        </p>
+    </section>
+
+    <section id="podcast" style="padding:40px; text-align:center;">
+        <h2>Podcast</h2>
+        <p>Konten podcast akan ditampilkan di sini.</p>
+    </section>
+
+    <section id="blog" style="padding:40px; text-align:center;">
+        <h2>Blog</h2>
+        <p>Konten blog akan ditampilkan di sini.</p>
+    </section>
+
+</body>
+
+</html>
